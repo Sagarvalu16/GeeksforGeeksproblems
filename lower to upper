@@ -1,0 +1,12 @@
+class Solution {
+  public:
+    string toUpper(string& s) {
+        
+        string result;
+        for(char ch : s){
+           ch = toupper(ch) ;  
+           result.push_back(ch);
+        }
+     return result;
+    }
+};
