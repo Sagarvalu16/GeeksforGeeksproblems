@@ -1,0 +1,26 @@
+#include<iostream>
+#include<vector>
+using namespace std;
+int mulofele(vector<int>mat){
+    int result = 1;
+    for(int ele : mat){
+        result *= ele;
+    }
+    return result;
+}
+
+int main (){
+   vector<int>mat;
+   int n;
+   cout<<"enter the size of vector";
+   cin>>n;
+
+   for(int i=1;i<=n;i++){
+    int ele;
+    cout<<"enter the "<<i<<"th"<<"element"<<endl;
+    cin>>ele;
+    mat.push_back(ele);
+   }
+   cout<<mulofele(mat);
+   return 0;
+}
