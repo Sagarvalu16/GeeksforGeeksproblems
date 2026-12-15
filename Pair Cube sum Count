@@ -1,0 +1,12 @@
+class Solution {
+  public:
+    int pairCubeCount(int n) {
+        int count = 0;
+        for (long long a = 1; a * a * a <= n; a++) {
+            for (long long b = 0; a * a * a + b * b * b <= n; b++) {
+                if (a * a * a + b * b * b == n) count++;
+            }
+        }
+        return count;
+    }
+};
