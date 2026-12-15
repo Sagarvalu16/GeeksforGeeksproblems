@@ -1,0 +1,11 @@
+class Solution {
+  public:
+    bool isVowel(char ch) {
+       bool flag = false;
+       ch = tolower(ch);
+       if(ch=='a'|| ch =='i'|| ch=='o' || ch == 'e' || ch =='u'){
+           flag = true;
+       }
+    return flag;   
+    }
+};
