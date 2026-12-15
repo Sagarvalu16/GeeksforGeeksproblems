@@ -1,0 +1,15 @@
+class Solution {
+  public:
+    bool armstrongNumber(int n) {
+        string s = to_string(n);
+        int d = s.size();
+        int sum = 0;
+        for (char ch : s) {
+            int digit = ch - '0';
+            int p = 1;
+            for (int i = 0; i < d; i++) p *= digit;
+            sum += p;
+        }
+        return sum == n;
+    }
+};
