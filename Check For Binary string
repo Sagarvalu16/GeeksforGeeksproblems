@@ -1,0 +1,13 @@
+class Solution {
+  public:
+    bool isBinary(string& s) {
+        
+          bool flag = true;
+       
+       for(char ch : s){
+           if(!(ch=='0') && !(ch=='1')) flag = false;
+       }
+       return flag;
+        
+    }
+};
