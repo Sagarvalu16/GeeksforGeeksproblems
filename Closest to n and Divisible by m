@@ -1,0 +1,19 @@
+class Solution {
+  public:
+    int closestNumber(int n, int m) {
+        int l=n ,g=n;
+        
+        while (!(l%m == 0) && !(g%m==0) ){
+            l--;
+            g++;
+        }
+        if(l%m == 0 && g%m ==0){
+            if(abs(l)>abs(g)) return l;
+            else return g;
+            
+        }
+        else if (l%m == 0)return l;
+        else return g;
+    }    
+    
+};
