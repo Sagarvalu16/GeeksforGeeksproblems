@@ -1,0 +1,8 @@
+class Solution {
+  public:
+    bool isPalindrome(vector<int> &arr) {
+         vector<int> result = arr;
+         reverse(arr.begin(),arr.end());
+         return result == arr;
+    }
+};
