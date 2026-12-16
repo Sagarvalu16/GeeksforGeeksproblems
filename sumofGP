@@ -1,0 +1,12 @@
+class Solution {
+  public:
+    int sumOfGP(int n, int a, int r) {
+        int sum = a;
+        int term = a;
+        for(int i =2; i<=n;i++){
+            term *= r;
+            sum += term;
+        }
+        return sum;
+    }
+};
