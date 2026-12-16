@@ -1,0 +1,30 @@
+class Solution {
+  public:
+    vector<string> extractInt(string &s) {
+        
+       vector<string>result;
+       
+       for(int i=0;i<s.size();i++){
+           
+           string buffer;
+           
+           if(s[i]>47 && s[i]<58){
+               
+               buffer.push_back(s[i]);
+               
+               for(int j=i+1;j<=s.size();j++){
+                   
+                   if(!(s[j]>47 && s[j]<58)){
+                       break;
+                    }
+                    
+                    buffer.push_back(s[j]);
+                    i++;
+                }
+               result.push_back(buffer);
+           }
+       }
+       return result;
+        
+    }
+};
