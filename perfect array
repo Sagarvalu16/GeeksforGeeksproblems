@@ -1,0 +1,26 @@
+class Solution {
+  public:
+    bool isPerfect(vector<int>& arr) {
+         bool f = true;
+         
+         if(arr.size() == 1){ f=false;}
+         
+         for(int i=1;i<arr.size()-1;i++){
+             if(arr[i] == arr[i-1]){
+                 if(arr[i]<arr[i+1]){
+                     f = false;
+                    }
+                }    
+             if(arr[i-1] > arr[i]){
+                    if(arr[i]<arr[i+1]){
+                         f = false;
+                        }
+                    if(arr[i]==arr[i+1]){
+                         f = false;
+                        }
+                }
+            }
+        return f;
+        
+    }
+};
