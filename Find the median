@@ -1,0 +1,14 @@
+class Solution {
+  public:
+    double findMedian(vector<int> &arr) {
+        float median;
+        
+           sort(arr.begin(),arr.end());
+           int n = arr.size();
+           if(n%2==0){
+            median = (arr[n/2] + arr[(n/2)-1])/2.0;
+           }
+           else median = arr[n/2];
+           return median;
+    }
+};
