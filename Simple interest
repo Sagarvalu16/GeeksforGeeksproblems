@@ -1,0 +1,18 @@
+#include <iostream>
+using namespace std;
+
+int simpleinterst(int p,int r,int t){
+    return (p*r*t)/100;
+}
+int main(){
+    int p,t;
+    float r;
+    cout<<"enter principle";
+    cin>>p;
+    cout<<"enter Rate";
+    cin>>r;
+    cout<<"enter Time";
+    cin>>t;
+
+    cout<<simpleinterst(p,r,t);
+}
