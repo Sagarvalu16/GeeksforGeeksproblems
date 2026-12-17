@@ -1,0 +1,16 @@
+class Solution {
+  public:
+    string isAutomorphic(int n) {
+        bool flag = true;
+        string sq = to_string(n*n);
+        string x = to_string(n);
+        
+        for(int i=1;i<=x.size();i++){
+            if(sq[sq.size()-i] != x[x.size()-i]){
+                flag = false;
+            }
+        }
+        if(flag) return "true";
+        else return "false";
+    }
+};
