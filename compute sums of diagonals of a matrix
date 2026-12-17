@@ -1,0 +1,37 @@
+#include <iostream>
+#include<vector>
+using namespace std;
+
+void diagonal(vector<vector<int>>arr, int size){
+    int principal =0;
+    int secondary =0;
+
+    for(int i=0;i<size;i++){
+        for(int j=0;j<size;j++){
+            if(i == j){
+                principal += arr[i][j];
+            }
+            if(i+j == (size -1)){
+                secondary += arr[i][j];
+            }
+        }
+    }
+    cout<<"Principal Diagonal: "<<principal<<endl;    
+    cout<<"secondary Diagonal: "<<secondary<<endl;   
+}
+
+int main(){
+    int size;
+    cout<<"enter the size of square matrix";
+    cin>>size;
+
+  vector<vector<int>> arr(size, vector<int>(size));
+
+  for(int i=0;i<size;i++){
+    for(int j=0;j<size;j++){
+        cout<<"enter the ("<<i<<","<<j<<")element";
+        cin>>arr[i][j];
+    }
+  }
+  diagonal(arr, size);
+}
