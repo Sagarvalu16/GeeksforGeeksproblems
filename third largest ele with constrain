@@ -1,0 +1,40 @@
+class Solution {
+  public:
+    int thirdLargest(vector<int> &arr) {
+        int l = -1;
+        int sl=l;
+        int tl=sl;
+
+        vector<int> temp = arr;
+        int idx = 0;
+        
+        for(int i=0;i<temp.size();i++){
+            if(temp[i]>l) {
+                l=temp[i];
+                idx=i;
+            }
+        }
+        
+        temp.erase(temp.begin()+idx);
+        if(temp.empty()) return tl;
+        
+        for(int i=0;i<temp.size();i++){
+            if(temp[i]>sl) {
+                sl=temp[i];
+                idx=i;
+            }
+        }
+        
+        temp.erase(temp.begin()+idx);
+        if(temp.empty())return tl;
+        
+        for(int i=0;i<temp.size();i++){
+            if(temp[i]>tl) {
+                tl=temp[i];
+            }
+        }
+        
+        
+        return tl;
+    }
+};
