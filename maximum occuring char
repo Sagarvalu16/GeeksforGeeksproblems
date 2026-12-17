@@ -1,0 +1,21 @@
+class Solution {
+  public:
+    char maxOccurringChar(string& s) {
+        map<char,int>frequancy;
+        
+        for(char ch:s){
+            if(frequancy.count(ch)){
+                frequancy[ch] += 1;
+            }
+            else frequancy.insert({ch,1});
+             
+        }
+        
+        char max = 'a';
+        for(char ch: s){
+            if(frequancy[ch] > frequancy[max]) max = ch;
+            else if(frequancy[ch] == frequancy[max]) max = (max < ch )?max:ch;
+        }
+        return max;
+    }
+};
