@@ -1,0 +1,13 @@
+class Solution {
+  public:
+    string removeDuplicates(string& s) {
+        string temp =s;
+        for(int i=1;i<temp.size();i++){
+            if(temp[i-1] == temp[i]){
+                temp.erase(i,1);
+                i--;
+            }
+        }
+        return temp;
+    }
+};
