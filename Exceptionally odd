@@ -1,0 +1,20 @@
+class Solution {
+  public:
+    int getOddOccurrence(vector<int>& arr) {
+        
+        map<int , int>freq;
+        
+       for(int ele :arr){
+          if(freq.count(ele)){
+              freq[ele] += 1;
+          }
+          else freq.insert({ele,1});
+       }
+       
+       for(auto &[key , val] : freq){
+           if(val%2 != 0){
+               return key;
+           }
+       }
+    }
+};
