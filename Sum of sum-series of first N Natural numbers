@@ -16,6 +16,7 @@ int sumofseries(int n){
 }
 
 int main (){
+int n;
  cin>>n;
  cout<<sumofseries(n);
 }
