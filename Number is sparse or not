@@ -1,0 +1,18 @@
+class Solution {
+  public:
+    bool isSparse(int n) {
+        
+        int prem = -1;
+        int crem =-1;
+        
+        while(n>0){
+            prem = crem;
+            crem = n%2;
+            n= n/2;
+            if(prem == crem && crem ==1){
+                return false;
+            }
+        }
+        return true;
+    }
+};
