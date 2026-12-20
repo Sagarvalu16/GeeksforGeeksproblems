@@ -1,0 +1,12 @@
+class Solution {
+  public:
+    int solve(int b, vector<int> &arr) {
+        int res = b;
+        for(int ele:arr){
+            if(ele == res){
+                res *= 2;
+            }
+        }
+        return res;
+    }
+};
