@@ -1,0 +1,15 @@
+class Solution {
+  public:
+    bool fascinating(int n) {
+     if(n<100) return false;
+     string res = to_string(n) + to_string(2*n) +to_string(3*n);
+      if(res.size() != 9)return false;
+      
+     set<int>s;
+     for(char ch:res){
+         if(ch == '0')return false;
+         s.insert(ch - '0');
+     }
+     return s.size() == 9;
+    }
+};
