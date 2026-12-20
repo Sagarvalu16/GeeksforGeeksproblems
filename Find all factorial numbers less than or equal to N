@@ -1,0 +1,16 @@
+class Solution {
+  public:
+    vector<long long> factorialNumbers(long long n) {
+        vector<long long>res;
+        long long fec = 1,i=1;
+        while(true){
+            fec *= i;
+            if(fec <= n){
+                 res.push_back(fec);
+            }
+            else break;
+            i++;
+        }
+        return res;
+    }
+};
