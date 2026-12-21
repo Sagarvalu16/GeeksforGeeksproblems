@@ -1,0 +1,21 @@
+class Solution {
+  public:
+    string uncommonChars(string& s1, string& s2) {
+        vector<bool> ck1(26,false);
+        vector<bool> ck2(26,false);
+        string temp1;
+        for (int i=0;i<s1.size();i++){
+            ck1[s1[i] - 'a'] = true ; 
+        }
+        for (int i=0;i<s2.size();i++){
+            ck2[s2[i] - 'a'] = true ; 
+        }
+        for(int i=0;i<26;i++){
+            if(ck1[i]^ck2[i]){
+                temp1.push_back('a'+ i);
+            }
+        }
+        
+        return temp1;
+    }
+};
