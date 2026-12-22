@@ -1,0 +1,6 @@
+class Solution {
+  public:
+    int maxHeight(int n) {
+       return (-1+sqrt(1+8*n))/2;
+    }
+};
