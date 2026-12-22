@@ -1,0 +1,12 @@
+class Solution {
+  public:
+    int nthPosition(int n) {
+        int buffer=0;
+        for(int i=1;i<=n;i=i*2){
+            if(i<=n){
+                buffer = i;
+            }
+        }
+        return buffer;
+    }
+};
