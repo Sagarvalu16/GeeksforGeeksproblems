@@ -1,0 +1,16 @@
+class Solution {
+  public:
+    int sumofproduct(int n) {
+        int sum = 0;
+        int y = 0;
+        for(int i=1;i<=n;i++){
+           y = n/i;
+           if(y<=n){
+                sum += i*y;
+           }
+        }
+        return sum;
+    }
+};
+
+
