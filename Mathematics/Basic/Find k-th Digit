@@ -1,0 +1,16 @@
+class Solution {
+  public:
+    int kthDigit(int a, int b, int k) {
+        long res = 1;
+        for(int i=1;i<=b;i++){
+            res *= a;
+        }
+        int temp =1;
+        for(int i=1;i<=k;i++){
+            temp = res%10;
+            res /= 10;
+        }
+        return temp;
+
+    }
+};
