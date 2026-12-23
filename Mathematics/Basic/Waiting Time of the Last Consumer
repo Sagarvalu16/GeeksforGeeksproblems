@@ -1,0 +1,9 @@
+class Solution {
+  public:
+    int waitingTime(int n, int x) {
+      if((10-x)<=0){
+          return 0;
+      }
+      return (10-x)*(n-1);
+    }
+};
