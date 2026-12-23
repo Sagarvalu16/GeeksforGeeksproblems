@@ -1,0 +1,17 @@
+class Solution {
+  public:
+    bool isPowerOf3(int n) {
+       int cb = 1;
+       for(int i=1;i<=n;i++){
+           if(n==1) return true;
+           cb *= 3;
+           if(cb == n){
+               return true;
+           }
+           else if(cb>n){
+               return false;
+           }
+       }
+       return false;
+    }
+};
