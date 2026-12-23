@@ -1,0 +1,15 @@
+
+class Solution {
+  public:
+    int numOfPerfectSquares(int a, int b) {
+        int count =0;
+         a = min(a,b);
+         b= max(a,b);
+        for(int i =sqrt(a);i<=sqrt(b);i++){
+            if((i*i)<a) continue;
+            if((i*i)>b) break;
+            count++;
+        }
+        return count;
+    }
+};
