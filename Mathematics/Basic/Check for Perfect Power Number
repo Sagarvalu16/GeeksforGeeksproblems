@@ -1,0 +1,16 @@
+class Solution {
+  public:
+    bool checkPower(int n) {
+        if (n == 1) return true;
+        for(int i=2;i<=sqrt(n);i++){
+           int bf = i*i;
+          while(bf<=n){
+              if(bf==n){
+                  return true;
+              }
+              bf *= i;
+          }  
+        }
+        return false;
+    }
+};
